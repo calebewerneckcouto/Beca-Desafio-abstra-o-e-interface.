@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Main - Interfaces" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="shapes.interfaces.Main" />
+    <module name="shapes-solid" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
